@@ -7,9 +7,11 @@
 <p align="center"><strong><a href="https://github.com/menottim/splintarr/releases/tag/v1.3.2">Version 1.3.2</a></strong> | Automated backlog search for Sonarr, designed for homelab use.</p>
 <p align="center"><a href="https://menottim.github.io/splintarr/">Website</a> · <a href="https://github.com/menottim/splintarr/wiki">Documentation</a> · <a href="https://github.com/menottim/splintarr/releases">Releases</a></p>
 
-> **Status: v1.3.2 -- Windows Docker Fix**
+> **This project is no longer maintained.** It will not receive new features, bug fixes, or security updates.
+
+> **Last release: v1.3.2 -- Windows Docker Fix**
 >
-> Splintarr is ready for use by homelab enthusiasts. Tested on Docker Desktop for Windows; Linux and macOS Docker environments are expected to work but have not been independently verified. **Radarr support is planned for a future release; currently supports Sonarr only.** This is AI-generated code (Claude Code) — treat accordingly.
+> Tested on Docker Desktop for Windows; Linux and macOS Docker environments are expected to work but have not been independently verified. **Supports Sonarr only.** This is AI-generated code (Claude Code) — treat accordingly.
 
 > **Is this Huntarr all over again?** No. The Huntarr incident wasn't just about specific bugs. It was about a development process with no code review, no security testing, and no way to catch problems before they shipped. Splintarr has a [security policy](SECURITY.md) with private disclosure via GitHub Security Advisories, a dedicated [security test suite](tests/security/), seven rounds of review (SAST, manual audit, active pentesting), GitHub CodeQL scanning with zero open alerts, and [five documented accepted risks](docs/explanation/security.md#known-limitations-and-accepted-risks) instead of ignored ones. When four vulnerabilities were found in v1.3.0, they were [filed as advisories](https://github.com/menottim/splintarr/security/advisories), fixed, and published within the same day. Read the [full Huntarr comparison](docs/explanation/huntarr-lessons.md) for the finding-by-finding breakdown.
 
